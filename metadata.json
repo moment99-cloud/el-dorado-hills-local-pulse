@@ -1,0 +1,5 @@
+{
+  "name": "El Dorado Hills Local Pulse",
+  "description": "An application that uses Gemini with Google Search grounding to find and summarize the latest local events and news happening in El Dorado Hills, California.",
+  "requestFramePermissions": []
+}
